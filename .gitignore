@@ -1,0 +1,12 @@
+# 依赖
+node_modules/
+*.log
+*.tgz
+.DS_Store
+.env
+# 构建产物
+dist/
+coverage/
+# IDE
+.vscode/
+.idea/

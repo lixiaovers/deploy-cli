@@ -1,0 +1,21 @@
+{
+  "name": "auto_deploy",
+  "version": "1.0.0",
+  "description": "自动发布前端打包",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "node index.js deploy",
+    "version": "node index.js -v"
+  },
+  "author": "buzz",
+  "license": "ISC",
+  "dependencies": {
+    "@inquirer/prompts": "^7.8.1",
+    "archiver": "^7.0.1",
+    "chalk": "^4.0.0",
+    "commander": "^14.0.0",
+    "glob": "^11.0.3",
+    "node-ssh": "^13.2.1"
+  }
+}
